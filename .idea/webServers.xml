@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="63d63d28-6350-4462-948c-4ce15bfe2701" name="Ubuntu Texas Linode">
+        <fileTransfer rootFolder="/root/projects" accessType="SFTP" host="198.58.111.220" port="22" sshConfigId="d42bb73e-2d94-4d3c-a798-b134700be5ed" sshConfig="Texas Ubuntu Linode SSH">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

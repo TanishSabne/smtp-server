@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="Ubuntu Texas Linode" exclude="node_modules;.svn;.cvs;.idea;.DS_Store;.git;.hg;*.hprof;*.pyc" remoteFilesAllowedToDisappearOnAutoupload="false" autoUploadExternalChanges="true">
+    <serverData>
+      <paths name="Ubuntu Texas Linode">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/smtp" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
